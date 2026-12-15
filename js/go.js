@@ -1,1 +1,1 @@
-window.location.href='https://landing.edema.website/arrived.html?c=03';
+window.location.href='http://landing.edema.website/arrived.html?c=03';
